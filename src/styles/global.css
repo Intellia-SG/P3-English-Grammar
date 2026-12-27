@@ -2124,3 +2124,114 @@ svg {
   background: #fef3c7;
   color: #92400e;
 }
+
+/* ===== Extra Mobile Polish for Phones (ScreenDeck, Mini-Labs & Tables) ===== */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+@media (max-width: 639px) {
+  /* Keep numbered ScreenDeck tabs on one clean swipeable row */
+  .lab-pill-row[role="tablist"] {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+    gap: 6px;
+  }
+
+  .lab-pill-row[role="tablist"]::-webkit-scrollbar {
+    display: none;
+  }
+
+  .lab-pill-row[role="tablist"] .lab-chip {
+    flex: 0 0 auto;
+    min-width: 34px;
+    justify-content: center;
+  }
+
+  /* Ensure Incorrect / Correct cards & MCQ grids stack cleanly on phones */
+  .wr-grid,
+  .options-grid,
+  .options-grid.cols-3 {
+    grid-template-columns: 1fr !important;
+    gap: 8px;
+  }
+
+  .option-btn,
+  .choice-row {
+    overflow-wrap: break-word;
+    word-break: break-word;
+    min-height: 46px;
+  }
+
+  .compare-table td,
+  .compare-table th {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .visual-lesson-box {
+    max-width: 100%;
+    display: flex;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .mobile-swipe-hint {
+    margin: 2px 0 10px;
+  }
+
+  /* Comfortable phone spacing for header & Lesson pager */
+  .lesson-pager {
+    position: sticky;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 10px 0 12px;
+    margin-top: 12px;
+    z-index: 20;
+  }
+
+  .screen-title {
+    font-size: 20.5px;
+    line-height: 1.25;
+  }
+
+  .clue-example-box {
+    padding: 12px;
+  }
+
+  .exam-stem {
+    font-size: 17.5px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+  }
+
+  .practice-set-rail {
+    width: 60px;
+  }
+
+  .practice-set-num {
+    font-size: 22px;
+  }
+
+  .practice-set-content {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 400px) {
+  .lesson-roadmap {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-pill {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+}
