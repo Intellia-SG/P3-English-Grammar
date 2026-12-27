@@ -1,0 +1,208 @@
+// 12 original, child-friendly Story / Sports / Daily-Life Spotlights (one per P3 lesson)
+// Helps students see the grammar working naturally in real action before rules!
+export const LESSON_STORIES = {
+  noun: {
+    badge: 'Picnic Story',
+    title: 'The Great Park Picnic',
+    image: './assets/picnic-scene.jpg',
+    caption: 'Spot the uncountable food words, tricky plurals, and possessive apostrophes!',
+    lines: [
+      { before: 'On Saturday, the ', clue: 'children’s', after: ' club organised a sunny picnic by the lake.' },
+      { before: 'Mum packed two ', clue: 'loaves', after: ' of bread, ', clue2: 'some fresh juice', after2: ' and a little honey.' },
+      { before: 'Suddenly, three ', clue: 'deer', after: ' trotted near the ', clue2: 'boys’', after2: ' backpacks!' },
+      { before: 'Mr Tan smiled and gave everyone ', clue: 'good advice', after: ': “Keep all your snacks inside closed boxes.”' },
+    ],
+    notice: [
+      '“children’s” (irregular plural + ’s) and “boys’” (plural ending in -s + ’).',
+      '“loaves” (-f → -ves) and “deer” (same in singular and plural).',
+      '“juice”, “honey” and “advice” are uncountable — NO -s added!',
+    ],
+  },
+  pronoun: {
+    badge: 'Sports Story',
+    title: 'The Relay Race Surprise',
+    image: './assets/pronouns-scene.jpg',
+    caption: 'Watch how reflexive and relative pronouns keep this sports story smooth!',
+    lines: [
+      { before: 'Before the relay, Maya reminded ', clue: 'herself', after: ' to hold the baton tightly.' },
+      { before: 'The coach ', clue: 'who', after: ' trained our team cheered from the grass.' },
+      { before: 'Ben dropped the baton ', clue: 'which', after: ' had a bright red stripe, yet recovered quickly!' },
+      { before: '“', clue: 'Whose', after: ' team won the trophy?” asked Dad. The twins smiled — they had trained by ', clue2: 'themselves', after2: '!' },
+    ],
+    notice: [
+      '“herself” and “themselves” reflect the action back onto the runners.',
+      '“who” links the person (coach); “which” links the object (baton).',
+      '“Whose” asks who owns the winning team!',
+    ],
+  },
+  verb: {
+    badge: 'Football Match',
+    title: 'Goal in the Final Minute',
+    image: './assets/park-scene.jpg',
+    caption: 'Spot which verbs pass action to an object and how subjects agree with verbs!',
+    lines: [
+      { before: 'The goalkeeper ', clue: 'kicked the ball', after: ' (transitive!) high across the midfield.' },
+      { before: 'Every player on our team ', clue: 'runs', after: ' toward the penalty box.' },
+      { before: 'The basket of orange slices ', clue: 'waits', after: ' beside the bench for halftime.' },
+      { before: 'When the whistle blew, the entire crowd ', clue: 'cheered', after: ' (intransitive — no object!) joyfully!' },
+    ],
+    notice: [
+      '“kicked the ball” has a direct object → Transitive verb.',
+      '“cheered” stands complete with no object → Intransitive verb.',
+      '“Every player runs” and “basket… waits” match singular true subjects!',
+    ],
+  },
+  adjective: {
+    badge: 'Trophy Showcase',
+    title: 'Choosing the Best Trophy',
+    image: './assets/compare-scene.jpg',
+    caption: 'Notice how comparison degrees and adjective order paint a crystal-clear picture!',
+    lines: [
+      { before: 'On the display table stood a ', clue: 'lovely small bronze', after: ' cup, a silver cup and a giant gold cup.' },
+      { before: 'The silver trophy was ', clue: 'taller than', after: ' the bronze one.' },
+      { before: 'The gleaming gold trophy was the ', clue: 'tallest', after: ' and ', clue2: 'most exciting', after2: ' prize of all!' },
+      { before: '“Winning feels even ', clue: 'better', after: ' when the whole team works together,” said Captain Dev.' },
+    ],
+    notice: [
+      '“lovely small bronze” follows Opinion → Size → Material.',
+      '“taller than” compares 2 trophies; “the tallest / most exciting” compares all 3.',
+      '“better” is the irregular comparative form of “good”!',
+    ],
+  },
+  adverb: {
+    badge: 'School Routine',
+    title: 'A Day in Class 5B',
+    image: './assets/classroom-scene.jpg',
+    caption: 'Check HOW OFTEN each habit happens and WHERE the adverb sits!',
+    lines: [
+      { before: 'Siti ', clue: 'always greets', after: ' her teachers politely at the classroom gate.' },
+      { before: 'Our class ', clue: 'is never', after: ' late for morning assembly.' },
+      { before: 'During art period, the pupils ', clue: 'often sketch', after: ' colourful birds.' },
+      { before: 'On Friday, the choir sang ', clue: 'sweetly on stage yesterday', after: ' — earning loud applause!' },
+    ],
+    notice: [
+      '“always greets” and “often sketch” sit BEFORE the main verb.',
+      '“is never” sits AFTER the be-verb “is”.',
+      'End order: sweetly (how) → on stage (where) → yesterday (when)!',
+    ],
+  },
+  articles: {
+    badge: 'Market Visit',
+    title: 'One Busy Morning',
+    image: './assets/market-scene.jpg',
+    caption: 'Listen to the sound traps (a/an) and spot where NO article is used!',
+    lines: [
+      { before: 'After walking for ', clue: 'an hour', after: ', Amir reached the bustling morning market.' },
+      { before: 'The stallholder in ', clue: 'a neat blue uniform', after: ' sold crisp apples.' },
+      { before: 'Amir paid with ', clue: 'a one-dollar', after: ' coin and hurried home to eat ', clue2: 'breakfast', after2: '.' },
+      { before: 'Later, he played ', clue: 'badminton', after: ' outside and practised ', clue2: 'the piano', after2: ' indoors.' },
+    ],
+    notice: [
+      '“an hour” (silent h) vs “a uniform” (“yoo” sound) and “a one-dollar” (“w” sound).',
+      '“breakfast” and “badminton” take zero article (no “the”).',
+      'Musical instrument “the piano” takes “the”!',
+    ],
+  },
+  preposition: {
+    badge: 'Treasure Hunt',
+    title: 'The Clue in the Study Room',
+    image: './assets/prepositions-scene.jpg',
+    caption: 'Spot the full prepositional phrases and confusing pairs in this mystery!',
+    lines: [
+      { before: 'The treasure map lay hidden ', clue: 'under the wooden desk', after: '.' },
+      { before: 'Ravi shared the clues ', clue: 'among', after: ' all five friends in his team.' },
+      { before: 'Grandpa had kept the box ', clue: 'since 2018', after: ' — waiting ', clue2: 'for seven years', after2: '!' },
+      { before: '', clue: 'Besides', after: ' a golden compass, the friends found a note tucked ', clue2: 'between two books', after2: '.' },
+    ],
+    notice: [
+      '“under the wooden desk” and “between two books” are full prepositional phrases.',
+      '“among” (5 friends) vs “between” (2 books).',
+      '“since 2018” (start point) vs “for seven years” (duration), and “Besides” (= in addition to).',
+    ],
+  },
+  conjunction: {
+    badge: 'Rainy Day Match',
+    title: 'The Wet-Weather Decision',
+    image: './assets/hero-grammar.jpg',
+    caption: 'See how paired connectors and contrast words keep the story flowing!',
+    lines: [
+      { before: 'We waited inside the hall ', clue: 'until', after: ' the thunder stopped.' },
+      { before: '“We can ', clue: 'either play chess or', after: ' read comics,” said Coach Tan.' },
+      { before: '', clue: 'Neither Mei nor', after: ' Priya wanted to sit idle.' },
+      { before: '', clue: 'Although', after: ' the field remained damp, the teams smiled and practised passes indoors.' },
+    ],
+    notice: [
+      '“until” marks the time limit when waiting ended.',
+      '“either… or” offers a choice; “neither… nor” says no to both.',
+      '“Although” connects contrast smoothly — NO “but” added!',
+    ],
+  },
+  tenses: {
+    badge: 'Park Mystery',
+    title: 'The Missing Whistle',
+    image: './assets/park-scene.jpg',
+    caption: 'Notice how Continuous (-ing) and Perfect (has/have/had + V3) tell exact timing!',
+    lines: [
+      { before: 'While the pupils ', clue: 'were warming up', after: ', Coach Lim noticed his whistle was missing.' },
+      { before: '“Look! My puppy ', clue: 'is carrying', after: ' something shiny right now!” shouted Noah.' },
+      { before: '“I ', clue: 'have already found', after: ' it!” laughed Maya, holding up the silver whistle.' },
+      { before: 'The cheeky puppy ', clue: 'had hidden', after: ' it behind the bench before practice even began!' },
+    ],
+    notice: [
+      '“were warming up” (Past Continuous) vs “is carrying” (Present Continuous right now).',
+      '“have already found” (Present Perfect — linked to now).',
+      '“had hidden” (Past Perfect — happened FIRST before practice began!).',
+    ],
+  },
+  sentences: {
+    badge: 'Science Fair',
+    title: 'Building the Volcano',
+    image: './assets/classroom-scene.jpg',
+    caption: 'Spot Simple, Compound and Complex sentences working together!',
+    lines: [
+      { before: 'Simple: ', clue: 'Our team built a clay volcano.', after: '' },
+      { before: 'Compound: ', clue: 'We poured vinegar inside, and', after: ' red foam bubbled over!' },
+      { before: 'Complex: ', clue: 'When the judges applauded,', after: ' everyone jumped with joy.' },
+      { before: 'Clear word order: ', clue: 'Priya neatly packed the model', after: ' after the show.' },
+    ],
+    notice: [
+      'Mix Simple (1 idea), Compound (, and/so/but) and Complex (when/because/although).',
+      'Zero fragments and zero comma-splice run-ons!',
+      'Smooth rearrangement: Subject → Manner → Verb → Object.',
+    ],
+  },
+  'subject-predicate': {
+    badge: 'Picnic Birdwatch',
+    title: 'Watchers by the Pond',
+    image: './assets/picnic-scene.jpg',
+    caption: 'Separate the core noun (Simple Subject) and verb team (Simple Predicate)!',
+    lines: [
+      { before: '', clue: 'The cheerful scouts in green', after: ' spotted a kingfisher. (Simple Subject: scouts)' },
+      { before: 'A flock of white egrets ', clue: 'will land near the reeds', after: '. (Simple Predicate: will land)' },
+      { before: 'There are ', clue: 'six floating lotus flowers', after: ' beside the log. (Simple Subject: flowers)' },
+      { before: 'Maya ', clue: 'has sketched every bird', after: ' in her notebook. (Simple Predicate: has sketched)' },
+    ],
+    notice: [
+      'Simple Subject drops adjectives and “of…” phrases → scouts, flowers.',
+      'Simple Predicate ALWAYS keeps helping verbs with the main verb → will land, has sketched.',
+      'Skip “There” in “There are…” sentences to find the real subject!',
+    ],
+  },
+  punctuation: {
+    badge: 'Comic Dialogue',
+    title: 'The Lost Kite Conversation',
+    image: './assets/hero-grammar.jpg',
+    caption: 'See apostrophes, commas, quotation marks and new-speaker lines in real dialogue!',
+    lines: [
+      { before: '', clue: '“Have you seen Ben’s green kite?”', after: ' asked Siti.' },
+      { before: 'On a new line: ', clue: '“Wait, it’s tangled in that tree!”', after: ' replied Amir.' },
+      { before: 'After a short climb', clue: ',', after: ' the boys freed the ', clue2: 'children’s', after2: ' kite safely.' },
+      { before: 'On ', clue: 'Friday, Maya', after: ' wrote the happy ending neatly without a single error.' },
+    ],
+    notice: [
+      'New speaker ALWAYS starts on a new line!',
+      'End marks (? ! , .) stay INSIDE the closing quotation marks.',
+      'Use apostrophes carefully: Ben’s (owner), it’s (it is), children’s (irregular plural owner).',
+    ],
+  },
+};
